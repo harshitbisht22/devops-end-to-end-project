@@ -1,0 +1,16 @@
+pipelins {
+    agent any 
+    enviroment {
+        IMAGE_NAME: "my-react-app"
+        IMAGE_TAG : "latest"
+        HOST_PORT: "3000"
+    }
+    stages{
+        stage('Checkout') {
+            steps{
+
+            }
+        }
+    }
+
+}
